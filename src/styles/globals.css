@@ -1,0 +1,11 @@
+@import './fonts.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { --background: 42 33% 96%; --foreground: 222 47% 10%; --muted: 220 15% 90%; --muted-foreground: 220 9% 42%; --border: 220 13% 82%; --primary: 222 89% 56%; --primary-foreground: 0 0% 100%; --surface: 0 0% 100%; --surface-foreground: 222 47% 10%; }
+  html { scroll-behavior: auto; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+  body { @apply min-h-screen bg-background font-sans text-foreground; }
+  ::selection { @apply bg-primary text-primary-foreground; }
+}
